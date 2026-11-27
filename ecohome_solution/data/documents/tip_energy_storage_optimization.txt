@@ -1,0 +1,25 @@
+Energy Storage Optimization (Home Batteries)
+
+How a home battery saves money:
+- Charge the battery from solar surplus around midday (or from the grid at off-peak rates) and discharge it during the evening peak, when grid electricity is most expensive.
+- The value of each stored kWh is roughly the peak rate minus the price paid to charge it, minus round-trip losses.
+
+Round-trip efficiency:
+- Lithium-ion home batteries typically return about 85 to 92 percent of the energy put into them. Storing 10 kWh therefore gives back about 9 kWh.
+- Arbitrage only pays when the peak price is clearly higher than the charging price divided by the efficiency. Example: charging at 0.09 USD per kWh with 90 percent efficiency costs 0.10 USD per delivered kWh, which is worth it if the peak rate is 0.30 USD.
+
+Recommended operating modes:
+- Self-consumption mode: store daytime solar surplus and use it in the evening. Best when export credits are low.
+- Time-of-use mode: keep the battery charged until the peak period starts, then discharge through the peak.
+- Backup reserve: keep 20 to 30 percent reserved for outages, more if storms are forecast.
+
+Battery health:
+- Avoid keeping the battery at 100 percent for long periods in hot weather and avoid frequent full discharges; most systems manage this automatically.
+- Install the battery in a shaded, ventilated location; high temperatures shorten battery life.
+
+Sizing:
+- Size the battery to cover your evening peak-period usage (for many homes 10 to 15 kWh) rather than your whole daily use.
+- Look at hourly usage data for the peak hours (for example 16:00 to 21:00) to estimate how much storage you actually need.
+
+EVs as storage:
+- Some EVs and chargers support bidirectional charging (vehicle-to-home). Where available, an EV battery can power the home during the peak, but check manufacturer and utility rules first.

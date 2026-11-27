@@ -1,0 +1,27 @@
+Seasonal Energy Management
+
+Summer:
+- Cooling drives summer bills, and the hottest hours (15:00 to 19:00) often overlap with peak electricity prices.
+- Pre-cool in the early afternoon, then raise the setpoint during the peak. Close blinds on south- and west-facing windows.
+- Solar production is high and days are long: run laundry, dishwasher and pool pumps around midday.
+- Use a grill or microwave instead of the oven on hot days to avoid adding heat indoors.
+
+Winter:
+- Heating drives winter bills. Lower the thermostat to 68F (20C) when awake and a few degrees lower at night.
+- Let sunlight in through south-facing windows during the day and close curtains at night to hold heat.
+- Solar production is lower and days are shorter, so off-peak overnight hours become the main cheap window for EV charging and appliances.
+- Check weatherstripping and caulking before the cold season; air leaks waste heat around doors, windows and attic hatches.
+
+Spring and autumn (shoulder seasons):
+- Mild weather often allows the HVAC to be switched off; open windows for night cooling instead.
+- Panels run cooler and efficiency is good, so sunny spring days are excellent for running large loads on solar.
+- Schedule HVAC maintenance in spring (cooling) and autumn (heating) before demand peaks.
+
+Pool season:
+- Pool pumps usually need fewer hours in cooler months. Reduce pump run time to match the season and use a cover to cut heating needs.
+
+Holidays and travel:
+- Before leaving for several days, set the thermostat to an away setting, turn the water heater to vacation mode and unplug standby electronics.
+
+Review twice a year:
+- Compare this season's bills with the same season last year to see whether schedules and setpoints are working, and update automation schedules when daylight saving time starts or ends.

@@ -1,0 +1,29 @@
+HVAC Optimization Strategies
+
+Heating and cooling are usually the largest share of a home's energy use, so small changes to thermostat settings and equipment care add up quickly.
+
+Thermostat setpoints:
+- In summer, set the thermostat to 78F (about 25.5C) when you are home and higher when you are away.
+- In winter, set it to 68F (20C) when awake and lower while asleep or away.
+- Turning the thermostat back 7 to 10F (4 to 5.5C) for about 8 hours a day can cut heating and cooling costs by up to 10 percent a year.
+- Each degree of setback for a full day saves roughly 1 to 3 percent on that day's heating or cooling energy, depending on climate and insulation.
+
+Pre-cooling and pre-heating around price peaks:
+- With time-of-use pricing, cool the house a few degrees below your normal setpoint in the two to three hours before the peak period starts (for example 13:00 to 16:00), then let the temperature drift up to 80 to 82F (27 to 28C) during the peak.
+- The building mass stores the coolness, so the air conditioner runs less when electricity is most expensive.
+- In winter the same idea works in reverse: pre-heat before the evening peak and lower the setpoint during it.
+- If the home has solar panels, pre-cool during the sunniest midday hours so the extra cooling runs on solar power.
+
+Equipment care:
+- Replace or clean air filters every one to three months; a clogged filter makes the system work harder.
+- Keep outdoor units clear of leaves and plants and have the system serviced once a year.
+- Seal and insulate ducts in attics and crawl spaces; leaky ducts can waste 20 to 30 percent of conditioned air.
+
+Fans and comfort:
+- In summer, ceiling fans let you raise the COOLING setpoint by about 4F (2C) with the same comfort. Turn fans off in empty rooms, because they cool people, not rooms.
+- In winter, this does not apply: fans do not let you lower the heating setpoint by the same amount. At most, run them on low in reverse (clockwise) to push warm air down from the ceiling.
+- Close blinds on sunny windows in the afternoon to reduce heat gain.
+
+Heat pumps:
+- Modern heat pumps deliver two to four units of heat for every unit of electricity, which makes them much cheaper to run than electric resistance heaters.
+- Avoid large setbacks with heat pumps that have backup resistance heat; a big morning recovery can switch on the expensive backup strips. Use smaller setbacks or a thermostat with adaptive recovery.

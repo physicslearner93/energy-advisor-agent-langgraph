@@ -1,0 +1,23 @@
+Understanding Time-of-Use Electricity Rates
+
+What time-of-use (TOU) pricing means:
+- Under a TOU plan the price per kWh depends on the hour. Rates are lowest overnight (off-peak), moderate during most of the day (mid-peak) and highest in the late afternoon and evening (peak), when demand on the grid is highest.
+- A common pattern is off-peak 22:00 to 06:00, mid-peak 06:00 to 16:00 and peak 16:00 to 21:00 on weekdays. Weekends and holidays are often priced at off-peak or mid-peak all day.
+- Peak prices are often two to three times the off-peak price. Some plans also add a demand charge during peak and mid-peak hours.
+
+Load shifting:
+- The same kWh costs less when it is used at a cheaper hour. Moving a 1.5 kWh dishwasher cycle from a 0.30 USD peak rate to a 0.09 USD off-peak rate saves about 0.32 USD per cycle, or roughly 115 USD a year if it runs daily.
+- Charging a 60 kWh EV session off-peak instead of at peak can save 10 USD or more per full charge.
+- To estimate savings: savings per use = kWh used x (old rate - new rate); annual savings = savings per use x uses per year.
+
+What to shift first:
+1. EV charging (largest and most flexible load)
+2. Pool pumps and water heating
+3. Laundry and dishwashers
+4. Pre-cooling or pre-heating so the HVAC runs less during the peak
+
+Combining TOU with solar:
+- With solar panels, midday hours can be cheaper than off-peak because the energy comes from your own roof. Prefer solar hours on sunny days and off-peak hours on cloudy days or for loads that must run at night.
+
+Checking your plan:
+- Rates, periods and seasons differ by utility. Confirm your plan's exact peak hours and prices on your utility bill or website before setting automation schedules.

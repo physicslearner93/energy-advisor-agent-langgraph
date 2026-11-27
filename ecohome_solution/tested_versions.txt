@@ -1,0 +1,12 @@
+Python 3.13.0
+chromadb                                 1.1.0
+langchain                                0.3.27
+langchain-chroma                         0.2.6
+langchain-community                      0.3.29
+langchain-core                           0.3.76
+langchain-openai                         0.3.33
+langgraph                                0.6.7
+matplotlib                               3.11.2
+openai                                   1.109.1
+pandas                                   2.3.2
+SQLAlchemy                               2.0.43

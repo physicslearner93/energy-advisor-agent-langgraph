@@ -1,0 +1,27 @@
+Smart Home Automation Tips
+
+Automation saves energy because it acts every day without anyone having to remember. The best automations shift flexible loads to cheap or solar hours and switch off things nobody is using.
+
+Scheduling rules that pay off:
+- Schedule the dishwasher, washing machine and dryer to start after 22:00 (off-peak) or in the late morning when solar output is high.
+- Set EV charging to start at the beginning of the off-peak window and finish shortly before departure.
+- Run pool pumps in the middle of the day on sunny days if you have solar, otherwise overnight off-peak.
+- Heat water with a heat pump water heater or a timer during off-peak or solar hours.
+
+Price-aware automations:
+- Many smart thermostats and home energy apps can read time-of-use schedules. Let them pre-cool or pre-heat before the peak and coast through it.
+- Pause non-essential loads (pool pump, second refrigerator, electric water heater) during the peak period, typically 16:00 to 21:00 on weekdays.
+
+Occupancy and presence:
+- Use geofencing or occupancy sensors to set the thermostat back when everyone has left and bring it back before arrival.
+- Motion sensors for lights in garages, closets, laundry rooms and outdoor areas prevent lights staying on for hours.
+
+Standby and phantom loads:
+- Smart plugs and power strips can cut standby power to TVs, game consoles, printers and chargers overnight. Standby loads are often 5 to 10 percent of a home's electricity use.
+
+Solar-aware automations:
+- If your inverter or energy monitor exposes live solar production, trigger flexible loads when solar output exceeds household consumption, so surplus power is used at home instead of exported at a low credit.
+
+Monitoring:
+- A whole-home energy monitor or the utility's hourly data shows which devices run during peak hours. Review it weekly and adjust schedules.
+- Start with the biggest flexible loads first: EV charging, HVAC, water heating and pool pumps usually matter far more than lighting.

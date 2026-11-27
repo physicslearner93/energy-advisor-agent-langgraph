@@ -1,0 +1,22 @@
+Renewable Energy Integration: Getting the Most from Home Solar
+
+Self-consumption first:
+- Solar power used directly in the home is usually worth more than solar power exported to the grid, especially under net billing plans where export credits are lower than retail prices.
+- Shift flexible loads (EV charging, dishwasher, laundry, pool pump, water heating, pre-cooling) into the hours of highest solar production, typically 10:00 to 15:00 on clear days.
+
+Reading the forecast:
+- Solar output tracks solar irradiance. A sunny day can produce three to five times as much as an overcast day, and rainy days often produce less than a fifth of a sunny day.
+- Use the hourly irradiance forecast to pick the best two to four hours for heavy loads. If tomorrow is cloudy, fall back to off-peak grid hours instead.
+- Panels lose efficiency when they get very hot (roughly 0.3 to 0.5 percent per degree Celsius above 25C), so cool, sunny spring days can rival hot summer days.
+
+EVs and solar:
+- A typical home system of 5 to 7 kW produces about 20 to 35 kWh on a clear day. An EV charging at 7 kW for three midday hours can absorb most of the surplus.
+- If the car is not home during the day, charge off-peak overnight and use solar for other loads.
+
+Maintenance:
+- Keep panels clear of heavy dust, leaves and snow. Check the monitoring app for sudden drops in output, which can indicate shading or an inverter fault.
+- Trim trees that begin to shade the array.
+
+Planning additions:
+- Before adding panels, reduce waste first (LEDs, efficient HVAC, insulation); a smaller system may then cover more of your needs.
+- Pairing solar with a battery lets you store midday surplus for the evening peak (see the energy storage tips).
